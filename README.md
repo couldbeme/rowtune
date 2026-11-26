@@ -144,8 +144,9 @@ result. Python entry points: `rowtune.core.attach_row_scales`, `rowtune.tune.tun
 ## Formats
 
 - **Supported and tested with this tool:** llama.cpp GGUF Q4_0, and OpenVINO INT4 with one scale per channel.
-- **Next, not yet tested:** GGUF K-quants such as Q4_K_M, whose scales are stored in 6 bits, so a tuned scale has to be rounded
-  again and part of the gain may be lost; and MLX 4-bit.
+- **Next, not yet in this tool:** GGUF K-quants such as Q4_K_M, and MLX 4-bit. A per-row factor fits K-quants exactly: it
+  multiplies the float16 super-block scales and leaves the 6-bit sub-block scales alone. My earlier scripts did this, and
+  on Q4_K_M files the result was a tie. I have not established why.
 - **Does not fit as it stands:** formats that store a codebook instead of a scale (palettised Core ML, the GGUF IQ types).
 
 ## What has been checked, and what has not
