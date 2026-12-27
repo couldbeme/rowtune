@@ -210,6 +210,10 @@ A short paper with the method, the measurements, related work and the machine-ch
 DOI [10.5281/zenodo.24557644](https://doi.org/10.5281/zenodo.24557644) (always the latest version; version 2 adds the
 baselines). The Lean file is in `lean/`.
 
+## Contact
+
+Alexandra Zhuravlyova, alexa.zhuravl@gmail.com
+
 ## Licence
 
 Apache-2.0, see `LICENSE` and `NOTICE`. Copyright 2026 Alexandra Zhuravlyova.
